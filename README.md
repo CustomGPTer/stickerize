@@ -12,6 +12,27 @@
 
 Stickerize turns your photos, GIFs and short videos into WhatsApp sticker packs. Cut-outs are made on your phone, People Packs build stickers of the people in your photos, and animated stickers are fitted to WhatsApp's limits. No internet permission, no adverts and no account.
 
+### Making stickers
+
+- **Two cut-out engines:** Quick through Google's on-device model, or Fine, fully offline and built in.
+- **Edge and mask tools:** A second pass with Clearcut's mask and edge tools.
+- **Animated stickers:** From GIFs and videos up to three seconds, fitted to WhatsApp's 500 KB limit.
+- **Batch packs:** Up to 30 photos at once. Mixed picks split into linked still and animated packs.
+
+### People Packs
+
+- **Find people:** Groups the faces in photos you choose.
+- **You confirm:** Groups are suggestions. Confirm or remove photos before naming a person.
+- **One tap:** Build a person's stickers, with extra packs if there are more than 30 photos.
+- **Kept private:** The face index is encrypted on your phone.
+
+### Your library
+
+- **Unlimited packs:** Keep as many packs as you like, with up to ten active in WhatsApp.
+- **Reorder and swap:** Rearrange stickers, swap them between packs, or export one image.
+- **Encrypted backups:** Password-protected backups with AES-256-GCM.
+- **Share packs:** Send a pack file to a friend who has Stickerize.
+
 ## Download the Stickerize APK
 
 - **Official download:** [torusapps.com/stickerize](https://torusapps.com/stickerize/), with the app's screens, release notes and privacy X-ray.
